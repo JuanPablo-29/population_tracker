@@ -7,9 +7,12 @@ from mss import mss
 import schedule
 from collect_data import collect_data
 
+#Change to adjust amount of units
 duration = 1
 
 population = 0
+
+#Change .minutes to .days
 schedule.every(duration).minutes.do(lambda: collect_data(population))
 
 monitor = {"top": 250, "left": 0, "width": 1500, "height": 1000}
